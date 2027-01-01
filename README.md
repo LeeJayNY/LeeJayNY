@@ -2,12 +2,12 @@
 <a href="https://liamhalloran.com">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-    <img src="assets/banner.svg" alt="Liam Halloran. IT Manager and software developer. Security+ certified." width="100%">
+    <img src="assets/banner.svg" alt="Liam Halloran. IT Manager and Software Developer at Hampton Jitney. Security+ certified." width="100%">
   </picture>
 </a>
 </p>
 
-I'm the IT Manager at Hampton Jitney. I also build software, mostly tools that use AI to take over tedious work, and run a homelab.
+I'm the IT Manager and Software Developer at Hampton Jitney. On my own time I build tools that use AI to take over tedious work, and run a homelab.
 
 ### What I'm building
 
