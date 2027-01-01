@@ -1,11 +1,13 @@
+<p>
 <a href="https://liamhalloran.com">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
     <img src="assets/banner.svg" alt="Liam Halloran. IT, cybersecurity and software from New York." width="100%">
   </picture>
 </a>
+</p>
 
-I'm the IT Manager at Hampton Jitney. I also build software, mostly tools that use AI to take over tedious work, and run more of a homelab than one person needs.
+I'm the IT Manager at Hampton Jitney. I also build software, mostly tools that use AI to take over tedious work, and run a homelab.
 
 ### What I'm building
 
