@@ -2,7 +2,7 @@
 <a href="https://liamhalloran.com">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-    <img src="assets/banner.svg" alt="Liam Halloran. IT, cybersecurity and software from New York." width="100%">
+    <img src="assets/banner.svg" alt="Liam Halloran. IT Manager and software developer. Security+ certified." width="100%">
   </picture>
 </a>
 </p>
