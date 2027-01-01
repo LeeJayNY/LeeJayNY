@@ -31,6 +31,4 @@ More on these at [liamhalloran.com/projects](https://liamhalloran.com/projects.h
 - [Google Cybersecurity Professional](https://www.credly.com/badges/95bc4b39-ea3c-4a74-a0bf-9b5701a9b377)
 - [Microsoft Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-us/LiamHalloran-3467/A9EFD3C36C7703F2?sharingId=6E900381BC6D82EF)
 
-### Get in touch
-
-[liam@liamhalloran.com](mailto:liam@liamhalloran.com) · [Website](https://liamhalloran.com) · [X](https://x.com/LeeJay) · [Instagram](https://instagram.com/liamleejay)
+[liamhalloran.com](https://liamhalloran.com)
